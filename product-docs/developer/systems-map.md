@@ -11,7 +11,7 @@
 | 3 | [YouTrack](https://convexintl.youtrack.cloud/) | Трекер задач JetBrains. В связке YouTrack / [GitLab](https://gitlab.com/convexintl) — вариант для полноценного отдела АСУ ТП с контролем версий кода. Адрес инстанса компании: convexintl.youtrack.cloud; GitLab компании: gitlab.com/convexintl (отдельной системой колонки не является). |
 | 4 | [Confluence](https://convexintl.atlassian.net/wiki/) | Внутренняя база знаний команды: архитектура и решения (ADR), требования, онбординг, протоколы встреч и разборы инцидентов. |
 | 5 | [GitBook](https://convexintl.gitbook.io/halle-s.15/) | Внешние инструкции и этот справочник Developer. |
-| 6 | [GitHub Pages](https://convexintl.github.io/) | Публичная витрина Developer — PLC · CPU · IP. |
+| 6 | [GitHub Pages](https://convexintl.github.io/) / [GitLab Pages](https://convexintl.gitlab.io/) | Публичная витрина Developer — PLC · CPU · IP и её зеркало на GitLab Pages (проект [convexintl/convexintl.gitlab.io](https://gitlab.com/convexintl/convexintl.gitlab.io)); зеркала ссылаются друг на друга. В GitLab мы тоже храним репозиторий, ведём проекты, трекер задач и ошибок, контроль версий и Wiki, Community chat. GitLab компании: [gitlab.com/convexintl](https://gitlab.com/convexintl). |
 
 ## Связанные системы
 
