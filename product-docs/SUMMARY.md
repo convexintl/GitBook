@@ -21,3 +21,11 @@
 * [Бренд компании](developer/brand.md)
 * [Что нового](developer/changelog.md)
 * [Ресурсы](developer/resources.md)
+
+## BrandKit
+
+* [BrandKit — бренд компании](brandkit/README.md)
+* [Логотипы](brandkit/logos.md)
+* [Иконки](brandkit/icons.md)
+* [Баннеры](brandkit/banners.md)
+* [Цвета и шрифт](brandkit/colors-font.md)
