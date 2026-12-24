@@ -1,27 +1,10 @@
 # Table of contents
 
-* [Welcome](README.md)
+* [Developer — PLC · CPU · IP](README.md)
 
-## Getting Started
+## Developer
 
-* [Getting started](getting-started/getting-started.md)
-* [Quickstart](getting-started/quickstart.md)
-* [Your first project](getting-started/your-first-project.md)
-
-## Core concepts
-
-* [Core concepts](core-concepts/core-concepts.md)
-* [Workspaces and projects](core-concepts/workspaces-and-projects.md)
-* [Permissions](core-concepts/permissions.md)
-
-## Guides
-
-* [Guides](guides/guides.md)
-* [Custom domains](guides/custom-domains.md)
-* [Automations](guides/automations.md)
-
-## Reference
-
-* [Reference](reference/reference.md)
-* [Configuration](reference/configuration.md)
-* [Glossary](reference/glossary.md)
+* [Siemens и Schneider Electric](developer/siemens-schneider.md)
+* [Пример проекта TIA Portal](developer/tia-portal-example.md)
+* [Проверка шкафа](developer/cabinet-checklist.md)
+* [Ресурсы](developer/resources.md)

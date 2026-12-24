@@ -1,30 +1,29 @@
 ---
 description: >-
-  Everything you need to build, deploy, and manage your projects on the
-  platform.
-icon: hand-wave
+  Developer-колонка электромонтажа Convexintl: программирование и настройка
+  PLC/ПЛК, CPU, HMI и IP в монтажных шкафах. Siemens и Schneider Electric.
 ---
 
-# Welcome
+# Developer — PLC · CPU · IP
 
-Welcome to the platform. These docs cover everything from your first project to advanced workflows — pick a starting point below or ask the Assistant to jump straight to what you need.
+Монтажные шкафы содержат PLC, CPU и IP — их нужно программировать и
+настраивать. Этот раздел GitBook — внешние инструкции Developer-колонки:
+что настраивается в шкафу, в каком порядке и как проверяется результат.
 
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question…</button>
+Главная страница Developer: https://convexintl.github.io/
 
-<button type="button" class="button secondary" data-action="ask" data-query="How do I deploy my first project" data-icon="rocket-launch">Deploy your first project</button><button type="button" class="button secondary" data-action="ask" data-query="How do I set up a custom domain" data-icon="globe">Set up a custom domain</button><button type="button" class="button secondary" data-action="ask" data-query="How do I invite my team" data-icon="user-group">Invite your team</button>
+## Что внутри
 
-***
+* **Siemens и Schneider Electric** — стек технологий двух вендоров: среды
+  разработки, линейки PLC, HMI/SCADA, промышленные сети и языки МЭК 61131-3.
+* **Пример проекта TIA Portal** — структура проекта на примере CPU 1214C
+  DC/DC/DC, панели KTP700 Basic PN и сети PROFINET с IO-Link Master.
+* **Проверка шкафа** — путь программной части от подтверждённой ревизии схемы
+  до финальной версии программы и протокола проверки.
+* **Ресурсы** — внешние ссылки по разработке ПО для ПЛК.
 
-{% hint style="success" icon="sparkles" %}
-**New: scheduled deploys and team-level audit logs.** Schedule deploys for any future date and review every action taken in your workspace.
-
-<a href="https://gitbook.com/docs/changelog" class="button secondary">See what's new</a>
+{% hint style="warning" %}
+Реальные IP-адреса, пароли и программы клиентов здесь не публикуются.
+Они живут в карточке проекта и архиве; в GitBook — только порядок
+настройки, шаблоны и примеры структуры.
 {% endhint %}
-
-## Where to start
-
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-rocket-launch" style="color:$primary;">:rocket-launch:</i></h4></td><td><h4>Getting started</h4></td><td>Set up your account and ship your first project in minutes.</td><td><a href="https://app.gitbook.com/s/GBbWcYGQWsixhB3GTqYV/getting-started">Getting Started</a></td></tr><tr><td><h4><i class="fa-book" style="color:$primary;">:book:</i></h4></td><td><h4>Core concepts</h4></td><td>Understand workspaces, projects, and how permissions work.</td><td><a href="https://app.gitbook.com/s/GBbWcYGQWsixhB3GTqYV/core-concepts">Core concepts</a></td></tr><tr><td><h4><i class="fa-graduation-cap" style="color:$primary;">:graduation-cap:</i></h4></td><td><h4>Guides</h4></td><td>Walkthroughs for common tasks like custom domains and automations.</td><td><a href="https://app.gitbook.com/s/GBbWcYGQWsixhB3GTqYV/guides">Guides</a></td></tr><tr><td><h4><i class="fa-book-open" style="color:$primary;">:book-open:</i></h4></td><td><h4>Reference</h4></td><td>Detailed configuration options, limits, and terminology.</td><td><a href="https://app.gitbook.com/s/GBbWcYGQWsixhB3GTqYV/reference">Reference</a></td></tr></tbody></table>
-
-## Popular tasks
-
-<table data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th><th data-type="content-ref"></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><h4>For builders</h4></td><td><a href="getting-started/quickstart.md">quickstart.md</a></td><td><a href="getting-started/your-first-project.md">your-first-project.md</a></td><td><a href="guides/custom-domains.md">custom-domains.md</a></td></tr><tr><td><h4>For admins</h4></td><td><a href="core-concepts/permissions.md">permissions.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td><td><a href="core-concepts/workspaces-and-projects.md">workspaces-and-projects.md</a></td></tr><tr><td><h4>For developers</h4></td><td><a href="guides/automations.md">automations.md</a></td><td><a href="reference/glossary.md">glossary.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td></tr></tbody></table>
