@@ -8,7 +8,7 @@
 |---|---|---|
 | 1 | [Jira](https://convexintl.atlassian.net/jira/) | Трекер задач программистов: чистовой проект с согласованием клиента, монтажника, руководителя проектов и инженеров, архив для клиентов. |
 | 2 | [Linear](https://linear.app/convexintl/) | Наша компания использует этот трекер задач (workspace convexintl, команды De и Ua). Для ведения проектов удалённой настройки и пусконаладки ПЛК (PLC), особенно в одиночку или небольшой командой разработчиков. |
-| 3 | [YouTrack](https://www.jetbrains.com/youtrack/) | Трекер задач JetBrains. В связке YouTrack / GitLab — вариант для полноценного отдела АСУ ТП с контролем версий кода. Единого адреса входа у YouTrack нет: у каждого инстанса свой адрес, ссылка ведёт на официальную страницу. |
+| 3 | [YouTrack](https://convexintl.youtrack.cloud/) | Трекер задач JetBrains. В связке YouTrack / GitLab — вариант для полноценного отдела АСУ ТП с контролем версий кода. Адрес инстанса компании: convexintl.youtrack.cloud. |
 | 4 | [Confluence](https://convexintl.atlassian.net/wiki/) | Внутренняя база знаний команды: архитектура и решения (ADR), требования, онбординг, протоколы встреч и разборы инцидентов. |
 | 5 | [GitBook](https://convexintl.gitbook.io/halle-s.15/) | Внешние инструкции и этот справочник Developer. |
 | 6 | [GitHub Pages](https://convexintl.github.io/) | Публичная витрина Developer — PLC · CPU · IP. |
