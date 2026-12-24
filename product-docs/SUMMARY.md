@@ -15,4 +15,5 @@
 * [Глоссарий UA/RU/DE/EN](developer/glossary.md)
 * [Меню и заголовки UA/RU/DE/EN](developer/i18n-menu.md)
 * [Связанные системы проекта](developer/systems-map.md)
+* [Что нового](developer/changelog.md)
 * [Ресурсы](developer/resources.md)
