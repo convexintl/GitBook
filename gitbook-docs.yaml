@@ -16,18 +16,6 @@ site:
           content:
             directory: ./product-docs
     - type: section
-      key: section-3
-      title: Landing Page
-      path: landing-page
-      children:
-        - type: space
-          key: space-3
-          title: Landing Page
-          path: landing-page
-          default: true
-          content:
-            directory: ./landing-page
-    - type: section
       key: section-4
       title: Untitled
       path: untitled
