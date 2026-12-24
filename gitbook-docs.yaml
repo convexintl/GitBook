@@ -13,22 +13,8 @@ site:
           title: Product Docs
           path: product-docs
           default: true
-          draft: true
           content:
             directory: ./product-docs
-    - type: section
-      key: section-2
-      title: Help Center
-      path: help-center
-      children:
-        - type: space
-          key: space-2
-          title: Help Center
-          path: help-center
-          default: true
-          draft: true
-          content:
-            directory: ./help-center
     - type: section
       key: section-3
       title: Landing Page
@@ -39,7 +25,6 @@ site:
           title: Landing Page
           path: landing-page
           default: true
-          draft: true
           content:
             directory: ./landing-page
     - type: section
@@ -52,6 +37,5 @@ site:
           title: Untitled
           path: untitled
           default: true
-          draft: true
           content:
             directory: ./untitled
