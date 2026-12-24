@@ -6,6 +6,7 @@
 
 * [Программист АСУ ТП и пусконаладчик (ПНР)](developer/plc-programmer-commissioning.md)
 * [Трекеры и удалённая ПНР PLC](developer/remote-commissioning-trackers.md)
+* [AI-агенты для АСУ ТП и ПНР](developer/ai-agents-commissioning.md)
 * [Siemens и Schneider Electric](developer/siemens-schneider.md)
 * [Пример проекта TIA Portal](developer/tia-portal-example.md)
 * [Софт программиста](developer/software.md)
