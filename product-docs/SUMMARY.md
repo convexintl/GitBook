@@ -12,4 +12,5 @@
 * [Шаблоны](developer/templates.md)
 * [Если шкаф не оживает](developer/troubleshooting.md)
 * [Глоссарий UA/RU/DE/EN](developer/glossary.md)
+* [Меню и заголовки UA/RU/DE/EN](developer/i18n-menu.md)
 * [Ресурсы](developer/resources.md)
