@@ -11,4 +11,5 @@
 * [Бэкап и версии](developer/backup.md)
 * [Шаблоны](developer/templates.md)
 * [Если шкаф не оживает](developer/troubleshooting.md)
+* [Глоссарий UA/RU/DE/EN](developer/glossary.md)
 * [Ресурсы](developer/resources.md)
