@@ -6,6 +6,7 @@
 
 * [Siemens и Schneider Electric](developer/siemens-schneider.md)
 * [Пример проекта TIA Portal](developer/tia-portal-example.md)
+* [Софт программиста](developer/software.md)
 * [Проверка шкафа](developer/cabinet-checklist.md)
 * [Безопасность и доступы](developer/security.md)
 * [Бэкап и версии](developer/backup.md)
